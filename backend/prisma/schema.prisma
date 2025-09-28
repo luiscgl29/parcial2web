@@ -1,0 +1,37 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model carrera {
+  idCarrera     Int          @id @default(autoincrement())
+  nombreCarrera String       @db.VarChar(15)
+  estudiante    estudiante[]
+}
+
+model estudiante {
+  idEstudiante Int      @id @default(autoincrement())
+  carne        Int      @unique(map: "carne")
+  nombre       String   @db.VarChar(15)
+  apellido     String   @db.VarChar(15)
+  correo       String   @db.VarChar(15)
+  telefono     String   @db.VarChar(15)
+  idCarrera    Int
+  idFacultad   Int
+  carrera      carrera  @relation(fields: [idCarrera], references: [idCarrera], onDelete: NoAction, onUpdate: NoAction, map: "estudiante_ibfk_1")
+  facultad     facultad @relation(fields: [idFacultad], references: [idFacultad], onDelete: NoAction, onUpdate: NoAction, map: "estudiante_ibfk_2")
+
+  @@index([idCarrera], map: "idCarrera")
+  @@index([idFacultad], map: "idFacultad")
+}
+
+model facultad {
+  idFacultad     Int          @id @default(autoincrement())
+  nombreFacultad String       @db.VarChar(15)
+  estudiante     estudiante[]
+}

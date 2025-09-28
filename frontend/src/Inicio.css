@@ -1,0 +1,31 @@
+.menu-estudiantes {
+  text-align: center;
+  margin: 50px auto;
+}
+
+.menu-estudiantes h1 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: #333;
+}
+
+.botones-menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-menu {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2196f3;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-menu:hover {
+  background-color: #1976d2;
+}

@@ -1,0 +1,54 @@
+.tabla-principal {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.seccion-estudiantes {
+  text-align: center;
+}
+
+.tabla-cabecera th {
+  border: 1px solid #ccc;
+  padding: 8px;
+  background-color: #f0f0f0;
+}
+
+.tabla-cuerpo td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.fila-estudiante:hover {
+  background-color: #fafafa;
+}
+
+button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-inscribir {
+  background-color: #4caf50;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.btn-editar {
+  background-color: #2196f3;
+  color: white;
+}
+
+.btn-eliminar {
+  background-color: #f44336;
+  color: white;
+}
+
+.acciones button {
+  margin: 0 5px;
+}
